@@ -1,4 +1,4 @@
-# Game Proyect
+# Game Project
 
 Para poder correr el juego se debe seguir las siguinetes instrucciones en la terminal
 
